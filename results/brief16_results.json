@@ -1,0 +1,22 @@
+{
+  "rho_30mas": {
+    "median_snr": 0.43198897990067797,
+    "frac_snr_gt_5": 0.0
+  },
+  "rho_60mas": {
+    "median_snr": 1.60224192404408,
+    "frac_snr_gt_5": 0.0
+  },
+  "rho_100mas": {
+    "median_snr": 4.485561928136978,
+    "frac_snr_gt_5": 0.346
+  },
+  "rho_150mas": {
+    "median_snr": 10.62706207651864,
+    "frac_snr_gt_5": 0.996
+  },
+  "rho_250mas": {
+    "median_snr": 29.29994349567753,
+    "frac_snr_gt_5": 1.0
+  }
+}
